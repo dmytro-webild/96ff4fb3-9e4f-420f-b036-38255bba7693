@@ -6,7 +6,18 @@ import LegalSection from "@/components/legal/LegalSection";
 
 export default function TermsAndConditionsPage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider
+      defaultButtonVariant="text-stagger"
+      defaultTextAnimation="entrance-slide"
+      borderRadius="rounded"
+      contentWidth="medium"
+      sizing="medium"
+      background="circleGradient"
+      cardStyle="glass-elevated"
+      primaryButtonStyle="gradient"
+      secondaryButtonStyle="glass"
+      headingFontWeight="normal"
+    >
       <LegalSection
         layout="page"
         title="Términos y Condiciones"
