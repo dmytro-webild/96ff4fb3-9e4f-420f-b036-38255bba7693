@@ -126,7 +126,7 @@ export default function HvacPage() {
 
         <div id="hero-carousel" data-section="hero-carousel">
           <HeroBillboardCarousel
-            title="Galería de Peludos"
+            title="Así se vive con nosotros "
             description="Momentos felices con nuestros miembros"
             background={{ variant: "plain" }}
             mediaItems={[
