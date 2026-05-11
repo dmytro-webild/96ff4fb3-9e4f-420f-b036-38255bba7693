@@ -34,7 +34,7 @@ export default function HvacPage() {
             brandName="Cartagena Pet Delivery"
             navItems={[
               { name: "Services", id: "services" },
-              { name: "Testimonials", id: "testimonials" },
+              { name: "Parque virtual", id: "hero-carousel" },
               { name: "Contact", id: "contact" },
             ]}
             button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
@@ -179,8 +179,8 @@ export default function HvacPage() {
             imageAlt="HVAC technician inspecting equipment"
             columns={[
               { title: "Services", items: [{ label: "Plan de suscripción", href: "#pricing" }, { label: "Atención personalizada", href: "#services" }] },
-              { title: "Compañía", items: [{ label: "Testimonios", href: "#testimonials" }, { label: "FAQ", href: "#faq" }, { label: "Contacto", href: "#contact" }] },
-              { title: "Contacto", items: [{ label: "3011471991", href: "tel:3011471991" }] },
+              { title: "Compañía", items: [{ label: "Parque virtual", href: "#hero-carousel" }, { label: "FAQ", href: "#faq" }, { label: "Contacto", href: "#contact" }] },
+              { title: "Contacto", items: [{ label: "cartagenapetdelivery@gmail.com", href: "mailto:cartagenapetdelivery@gmail.com" }, { label: "Cartagena, Colombia", href: "#" }, { label: "3011471991", href: "tel:3011471991" }] },
             ]}
             copyrightText="© 2026 | Cartagena Pet Delivery"
           />
