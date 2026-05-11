@@ -128,6 +128,7 @@ export default function HvacPage() {
           <HeroBillboardCarousel
             title="Galería de Peludos"
             description="Momentos felices con nuestros miembros"
+            background={{ variant: "plain" }}
             mediaItems={[
               { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg" },
               { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.jpg" },
