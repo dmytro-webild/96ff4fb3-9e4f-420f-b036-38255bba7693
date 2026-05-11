@@ -30,7 +30,7 @@ export default function HvacPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
           <NavbarLayoutFloatingInline
-            brandName="Cartagena Pet Delivery "
+            brandName="Cartagena Pet Delivery"
             navItems={[
               { name: "Services", id: "services" },
               { name: "Testimonials", id: "testimonials" },
@@ -57,18 +57,18 @@ export default function HvacPage() {
 
         <div id="features-comparison" data-section="features-comparison">
           <FeatureCardSixteen
-            title="Primero"
-            description="An honest look at our service model and how it impacts your home climate comfort."
+            title="Cuidar de tu mascota no debería sentirse como otra tarea más "
+            description="Nosotros resolvemos esto: "
             textboxLayout="default"
             animationType="slide-up"
             negativeCard={{
               items: [
-                "Initial consultation time", "Wait times during peak season", "Cost of premium parts", "Complex system requirements", "Occasional site access delays"
+                "Quedarte sin alimento", "Olvidar antiparasitarios", "Esperar domicilios tardios", "Repetir lo mismo cada mes", "Resolver urgencias sin tiempo"
               ]
             }}
             positiveCard={{
               items: [
-                "24/7 emergency availability", "Certified expert technicians", "Extended system longevity", "Transparent pricing structures", "100% satisfaction guarantee"
+                "Entrega puntual", "Domicilio sin costo", "Seguimiento inteligente ", "Atención humana real", "Prioridad operativa"
               ]
             }}
             useInvertedBackground={false}
@@ -95,13 +95,13 @@ export default function HvacPage() {
 
         <div id="pricing" data-section="pricing">
           <PricingCardNine
-            title="Choose Your Plan"
-            description="Flexible options designed for your comfort needs."
+            title="Acceso "
+            description="No todos necesitan lo mismo. Todos merecen tranquilidad. "
             animationType="slide-up"
             textboxLayout="default"
             useInvertedBackground={false}
             plans={[
-              { id: "p1", title: "Essential", price: "$99", period: "/mo", features: ["Standard Maintenance", "Priority Scheduling", "System Diagnostic", "Filter Replacement"], button: { text: "comenzar aquí" }, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-2.jpg" },
+              { id: "p1", title: "Member ", price: "$99", period: "/mo", features: ["Reposición de alimento ", "Entrega priorizada", "Historial de consumo ", "Atención directa"], button: { text: "comenzar aquí" }, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-2.jpg" },
               { id: "p2", title: "Premium", price: "$199", period: "/mo", features: ["All Essential", "24/7 Emergency Support", "Extended Warranty", "Parts Coverage", "Annual Deep Cleaning", "Energy Efficiency Audit", "No Service Fees"], button: { text: "comenzar aquí" }, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-3.jpg" }
             ]}
           />
