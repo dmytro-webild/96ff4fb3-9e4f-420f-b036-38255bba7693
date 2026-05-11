@@ -4,12 +4,11 @@ import ReactLenis from "lenis/react";
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 import HeroOverlay from "@/components/sections/hero/HeroOverlay";
-import HeroBillboardCarousel from "@/components/sections/hero/HeroBillboardCarousel";
 import FeatureCardOne from "@/components/sections/feature/FeatureCardOne";
 import FeatureCardSixteen from "@/components/sections/feature/FeatureCardSixteen";
 import PricingCardNine from "@/components/sections/pricing/PricingCardNine";
 import TestimonialCardThirteen from "@/components/sections/testimonial/TestimonialCardThirteen";
-import FaqSplitText from "@/components/sections/faq/FaqSplitText";
+import FaqDouble from "@/components/sections/faq/FaqDouble";
 import ContactCTA from "@/components/sections/contact/ContactCTA";
 import FooterMedia from "@/components/sections/footer/FooterMedia";
 import { Phone } from "lucide-react";
@@ -37,7 +36,7 @@ export default function HvacPage() {
               { name: "Testimonials", id: "testimonials" },
               { name: "Contact", id: "contact" },
             ]}
-            button={{ text: "WhatsApp ", href: "#contact" }}
+            button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
             animateOnLoad={false}
           />
         </div>
@@ -46,15 +45,8 @@ export default function HvacPage() {
           <HeroOverlay
             title="Recordamos por ti."
             description="Professional heating, ventilation, and air conditioning services for homes and businesses. From installations to emergency repairs, we keep your climate perfect year-round."
-            avatars={[
-              { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg", alt: "Client" },
-              { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.jpg", alt: "Client" },
-              { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.jpg", alt: "Client" },
-            ]}
-            avatarText="Trusted by 500+ clients"
             buttons={[
-              { text: "Schedule Service", href: "#contact" },
-              { text: "Our Services", href: "#services" },
+              { text: "Hablar por WhatsApp", href: "https://wa.me/573011471991" },
             ]}
             buttonAnimation="slide-up"
             videoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Czms1yk2v46cvWKFNhilmrsB4C/uploaded-1778462599532-spb9uopo.mp4"
@@ -131,36 +123,19 @@ export default function HvacPage() {
           />
         </div>
         
-        <div id="hero-billboard" data-section="hero-billboard">
-          <HeroBillboardCarousel
-            title="Our Work In Action"
-            description="A visual gallery of our recent projects and professional installations."
-            background={{ variant: "plain" }}
-            mediaItems={[
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-4.jpg" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-5.jpg?_wi=2" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-6.jpg" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-10.jpg?_wi=1" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg?_wi=2" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.jpg?_wi=2" }
-            ]}
-          />
-        </div>
-        
         <div id="faq" data-section="faq">
-          <FaqSplitText
-            sideTitle="Frequently Asked Questions"
-            buttons={[{ text: "Contact Us", href: "#contact" }]}
-            buttonAnimation="slide-up"
+          <FaqDouble
+            title="Frequently Asked Questions"
+            description="Everything you need to know about our services."
             faqsAnimation="slide-up"
-            textPosition="left"
+            textboxLayout="default"
             useInvertedBackground={false}
             faqs={[
-              { id: "1", title: "Do you offer 24/7 emergency service?", content: "Yes! We provide round-the-clock emergency HVAC service. If your system breaks down in the middle of the night or on a weekend, call us and a technician will be at your door as soon as possible." },
-              { id: "2", title: "How often should I service my HVAC system?", content: "We recommend servicing your system at least twice a year — once before summer for cooling and once before winter for heating. Regular maintenance extends your system's life and keeps energy bills low." },
-              { id: "3", title: "What brands do you install and repair?", content: "We work with all major HVAC brands including Carrier, Trane, Lennox, Daikin, Rheem, and more. Our technicians are trained and certified across multiple manufacturers." },
-              { id: "4", title: "Do you offer financing options?", content: "Yes, we offer flexible financing plans for new installations and major repairs. Ask about our 0% interest options so you can stay comfortable without straining your budget." },
-              { id: "5", title: "How long does a typical installation take?", content: "Most residential HVAC installations are completed in one day. Larger commercial projects may take 2-3 days depending on the scope. We'll give you an accurate timeline during your consultation." },
+              { id: "1", title: "Do you offer 24/7 emergency service?", content: "Yes! We provide round-the-clock emergency HVAC service." },
+              { id: "2", title: "How often should I service my HVAC system?", content: "We recommend servicing your system at least twice a year." },
+              { id: "3", title: "What brands do you install and repair?", content: "We work with all major HVAC brands including Carrier, Trane, Lennox, and more." },
+              { id: "4", title: "Do you offer financing options?", content: "Yes, we offer flexible financing plans for new installations." },
+              { id: "5", title: "How long does a typical installation take?", content: "Most residential HVAC installations are completed in one day." },
             ]}
           />
         </div>
