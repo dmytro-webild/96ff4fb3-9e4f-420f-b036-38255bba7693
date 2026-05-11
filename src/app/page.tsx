@@ -5,7 +5,6 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 import HeroOverlay from "@/components/sections/hero/HeroOverlay";
 import HeroBillboardCarousel from "@/components/sections/hero/HeroBillboardCarousel";
-import MetricSplitMediaAbout from "@/components/sections/about/MetricSplitMediaAbout";
 import FeatureCardOne from "@/components/sections/feature/FeatureCardOne";
 import FeatureCardSixteen from "@/components/sections/feature/FeatureCardSixteen";
 import PricingCardNine from "@/components/sections/pricing/PricingCardNine";
@@ -35,7 +34,6 @@ export default function HvacPage() {
             brandName="Cartagena Pet Delivery "
             navItems={[
               { name: "Services", id: "services" },
-              { name: "About", id: "about" },
               { name: "Testimonials", id: "testimonials" },
               { name: "Contact", id: "contact" },
             ]}
@@ -85,24 +83,6 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="about" data-section="about">
-          <MetricSplitMediaAbout
-            tag="About Us"
-            title="About AirPro"
-            description="AirPro HVAC has been keeping homes and businesses comfortable for nearly two decades. Our certified technicians deliver expert installations, maintenance, and repairs — backed by transparent pricing and a commitment to getting the job done right the first time."
-            metrics={[
-              { value: "2,500+", title: "Systems installed and serviced" },
-              { value: "98%", title: "Customer satisfaction rate" },
-            ]}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-2.jpg"
-            imageAlt="Commercial HVAC units on rooftop"
-            mediaBadge={{ text: "Active Now", avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-3.jpg", avatarAlt: "Technician" }}
-            mediaAnimation="slide-up"
-            metricsAnimation="slide-up"
-            useInvertedBackground={false}
-          />
-        </div>
-
         <div id="services" data-section="services">
           <FeatureCardOne
             title="Segundo"
@@ -129,8 +109,8 @@ export default function HvacPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             plans={[
-              { id: "p1", title: "Essential", price: "$99", period: "/mo", features: ["Standard Maintenance", "Priority Scheduling", "System Diagnostic", "Filter Replacement"], button: { text: "comenzar aquí" } },
-              { id: "p2", title: "Premium", price: "$199", period: "/mo", features: ["All Essential", "24/7 Emergency Support", "Extended Warranty", "Parts Coverage", "Annual Deep Cleaning", "Energy Efficiency Audit", "No Service Fees"], button: { text: "comenzar aquí" } }
+              { id: "p1", title: "Essential", price: "$99", period: "/mo", features: ["Standard Maintenance", "Priority Scheduling", "System Diagnostic", "Filter Replacement"], button: { text: "comenzar aquí" }, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-2.jpg" },
+              { id: "p2", title: "Premium", price: "$199", period: "/mo", features: ["All Essential", "24/7 Emergency Support", "Extended Warranty", "Parts Coverage", "Annual Deep Cleaning", "Energy Efficiency Audit", "No Service Fees"], button: { text: "comenzar aquí" }, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-3.jpg" }
             ]}
           />
         </div>
@@ -207,7 +187,7 @@ export default function HvacPage() {
             imageAlt="HVAC technician inspecting equipment"
             columns={[
               { title: "Services", items: [{ label: "AC Installation", href: "#services" }, { label: "Heating Systems", href: "#services" }, { label: "Maintenance Plans", href: "#services" }, { label: "Emergency Repairs", href: "#services" }] },
-              { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Testimonials", href: "#testimonials" }, { label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }] },
+              { title: "Company", items: [{ label: "Testimonials", href: "#testimonials" }, { label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }] },
               { title: "Contact", items: [{ label: "(555) 987-6543", href: "tel:5559876543" }, { label: "info@airprohvac.com", href: "mailto:info@airprohvac.com" }, { label: "Austin, TX" }] },
             ]}
             copyrightText="© 2026 | AirPro HVAC"
