@@ -4,6 +4,7 @@ import ReactLenis from "lenis/react";
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 import HeroOverlay from "@/components/sections/hero/HeroOverlay";
+import HeroBillboardCarousel from "@/components/sections/hero/HeroBillboardCarousel";
 import FeatureCardOne from "@/components/sections/feature/FeatureCardOne";
 import FeatureCardSixteen from "@/components/sections/feature/FeatureCardSixteen";
 import PricingCardNine from "@/components/sections/pricing/PricingCardNine";
@@ -120,6 +121,21 @@ export default function HvacPage() {
             animationType="slide-up"
             textboxLayout="default"
             useInvertedBackground={false}
+          />
+        </div>
+
+        <div id="hero-carousel" data-section="hero-carousel">
+          <HeroBillboardCarousel
+            title="Galería de Peludos"
+            description="Momentos felices con nuestros miembros"
+            mediaItems={[
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.jpg" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.jpg" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.jpg" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.jpg" }
+            ]}
           />
         </div>
         
