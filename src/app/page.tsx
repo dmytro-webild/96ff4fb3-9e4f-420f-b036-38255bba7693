@@ -183,7 +183,7 @@ export default function HvacPage() {
               { title: "Contacto", items: [{ label: "cartagenapetdelivery@gmail.com", href: "mailto:cartagenapetdelivery@gmail.com" }, { label: "Cartagena, Colombia", href: "#" }, { label: "3011471991", href: "tel:3011471991" }] },
             ]}
             copyrightText="© 2026 | Cartagena Pet Delivery"
-            onPrivacyClick={() => window.open("/terminos-y-condiciones", "_blank")}
+            onPrivacyClick={() => window.open("/terminos-y-condiciones", "_blank", "noopener,noreferrer")}
           />
         </div>
       </ReactLenis>
