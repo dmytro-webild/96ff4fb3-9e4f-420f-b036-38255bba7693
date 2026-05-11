@@ -65,7 +65,7 @@ export default function HvacPage() {
 
         <div id="features-comparison" data-section="features-comparison">
           <FeatureCardSixteen
-            title="Pros & Cons Comparison"
+            title="Primero"
             description="An honest look at our service model and how it impacts your home climate comfort."
             textboxLayout="default"
             animationType="slide-up"
@@ -86,7 +86,7 @@ export default function HvacPage() {
         <div id="about" data-section="about">
           <MetricSplitMediaAbout
             tag="About Us"
-            title="Reliable Climate Solutions Since 2005"
+            title="Borrar"
             description="AirPro HVAC has been keeping homes and businesses comfortable for nearly two decades. Our certified technicians deliver expert installations, maintenance, and repairs — backed by transparent pricing and a commitment to getting the job done right the first time."
             metrics={[
               { value: "2,500+", title: "Systems installed and serviced" },
@@ -103,7 +103,7 @@ export default function HvacPage() {
 
         <div id="services" data-section="services">
           <FeatureCardOne
-            title="Our Services"
+            title="Segundo"
             description="From installations to emergency repairs, we have your comfort covered."
             features={[
               { title: "AC Installation", description: "Expert installation of high-efficiency air conditioning systems for homes and commercial spaces.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-4.jpg?_wi=1", imageAlt: "AC installation service" },
