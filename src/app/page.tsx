@@ -157,7 +157,7 @@ export default function HvacPage() {
 
         <div id="footer" data-section="footer">
           <FooterMedia
-            logoText="AirPro HVAC"
+            logoText="Cartagena Pet Delivery "
             imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-10.jpg?_wi=2"
             imageAlt="HVAC technician inspecting equipment"
             columns={[
