@@ -31,21 +31,21 @@ export default function HvacPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
           <NavbarLayoutFloatingInline
-            brandName="AirPro HVAC"
+            brandName="Cartagena Pet Delivery "
             navItems={[
               { name: "Services", id: "services" },
               { name: "About", id: "about" },
               { name: "Testimonials", id: "testimonials" },
               { name: "Contact", id: "contact" },
             ]}
-            button={{ text: "Get a Quote", href: "#contact" }}
+            button={{ text: "WhatsApp ", href: "#contact" }}
             animateOnLoad={false}
           />
         </div>
 
         <div id="hero" data-section="hero">
           <HeroOverlay
-            title="Your Comfort Is Our Priority"
+            title="Recordamos por ti"
             description="Professional heating, ventilation, and air conditioning services for homes and businesses. From installations to emergency repairs, we keep your climate perfect year-round."
             avatars={[
               { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.jpg", alt: "Client" },
