@@ -57,7 +57,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="features-comparison" data-section="features-comparison" className="bg-[#0D1B2A] py-16">
+        <div id="features-comparison" data-section="features-comparison" className="bg-[#0D1B2A] py-8">
           <FeatureCardSixteen
             title="Cuidar de tu mascota no debería sentirse como otra tarea más "
             description="Nosotros resolvemos esto: "
@@ -77,7 +77,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="services" data-section="services" className="bg-[#E7DFD1] py-16">
+        <div id="services" data-section="services" className="bg-[#E7DFD1] py-8">
           <FeatureCardOne
             title="Así debería sentirse cuidar de tu mascota "
             description="Sin urgencias, sin olvidos, sin interrupciones. Solo tranquilidad, sabiendo que todo siempre estará resuelto. "
@@ -95,7 +95,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="pricing" data-section="pricing" className="bg-[#0D1B2A] py-16">
+        <div id="pricing" data-section="pricing" className="bg-[#0D1B2A] py-8">
           <PricingCardNine
             title="Acceso "
             description="No todos necesitan lo mismo. Todos merecen tranquilidad. "
@@ -109,7 +109,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="testimonials" data-section="testimonials" className="bg-[#E7DFD1] py-16">
+        <div id="testimonials" data-section="testimonials" className="bg-[#E7DFD1] py-8">
           <TestimonialCardThirteen
             title="Lo que dicen nuestros clientes"
             description="La tranquilidad de saber que sus mascotas están bien nutridas"
@@ -125,7 +125,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="hero-carousel" data-section="hero-carousel" className="bg-[#0D1B2A] py-16">
+        <div id="hero-carousel" data-section="hero-carousel" className="bg-[#0D1B2A] py-8">
           <HeroBillboardCarousel
             title="Así se vive con nosotros "
             description="Momentos felices con nuestros miembros"
@@ -141,7 +141,7 @@ export default function HvacPage() {
           />
         </div>
         
-        <div id="faq" data-section="faq" className="bg-[#E7DFD1] py-16">
+        <div id="faq" data-section="faq" className="bg-[#E7DFD1] py-8">
           <FaqDouble
             title="Preguntas Frecuentes "
             description="Todo lo que necesitas saber sobre nuestro servicio "
@@ -158,7 +158,7 @@ export default function HvacPage() {
           />
         </div>
 
-        <div id="contact" data-section="contact" className="bg-[#0D1B2A] py-16">
+        <div id="contact" data-section="contact" className="bg-[#0D1B2A] py-8">
           <ContactCTA
             tag="Contacto "
             tagIcon={Phone}

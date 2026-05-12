@@ -20,7 +20,7 @@ export default function TermsPage() {
       headingFontWeight="semibold"
     >
       <ReactLenis root>
-        <div className="bg-[#E7DFD1] pb-20">
+        <div className="bg-[#E7DFD1] py-8">
             <NavbarLayoutFloatingInline
                 brandName="Cartagena Pet Delivery"
                 navItems={[
