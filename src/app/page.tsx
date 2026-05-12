@@ -176,7 +176,7 @@ export default function HvacPage() {
         <div id="footer" data-section="footer" className="bg-[#E7DFD1] py-8">
           <FooterMedia
             logoText="Cartagena Pet Delivery "
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/hvac/img-10.jpg?_wi=2"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Czms1yk2v46cvWKFNhilmrsB4C/uploaded-1778593421672-pl1u9w70.png"
             imageAlt="HVAC technician inspecting equipment"
             columns={[
               { title: "Servicios", items: [{ label: "Plan de suscripción", href: "#pricing" }, { label: "Atención personalizada", href: "#services" }] },
