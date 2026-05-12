@@ -16,8 +16,9 @@ export const metadata: Metadata = { title: 'Professional HVAC Services | Heating
 
 
 
-const raleway = Raleway({
-  variable: "--font-raleway",
+
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
 });
 
@@ -29,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${raleway.variable} antialiased`}>
+        <body className={`${montserrat.variable} antialiased`}>
           <Tag />
           {children}
           <script
