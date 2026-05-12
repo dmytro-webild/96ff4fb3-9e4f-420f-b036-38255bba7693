@@ -1,7 +1,7 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarStyleCentered from "@/components/navbar/NavbarStyleCentered/NavbarStyleCentered";
+import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 import LegalSection from "@/components/legal/LegalSection";
 import ReactLenis from "lenis/react";
 
@@ -21,14 +21,14 @@ export default function TermsPage() {
     >
       <ReactLenis root>
         <div className="bg-[#E7DFD1] py-8">
-          <NavbarStyleCentered
+          <NavbarLayoutFloatingInline
             brandName="Cartagena Pet Delivery"
             navItems={[
               { name: "Home", id: "/" },
               { name: "Services", id: "/#services" },
               { name: "Contacto", id: "/#contact" },
             ]}
-            button={{ text: "WhatsApp", href: "https://wa.me/573011471991" }}
+            button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
           />
         </div>
         <div className="bg-[#E7DFD1] py-16">
@@ -39,16 +39,16 @@ export default function TermsPage() {
               subtitle="Términos de Servicio, Privacidad y Devoluciones"
               sections={[
                 {
-                  heading: "Terminos y condiciones",                  content: { type: "paragraph", text: "Al utilizar Cartagena Pet Delivery, usted acepta nuestras condiciones de servicio. Proporcionamos servicios de gestión y entrega para mascotas. Los pedidos se procesan según disponibilidad. Los precios y servicios pueden estar sujetos a cambios sin previo aviso." }
+                  heading: "Terminos y condiciones",                  content: { type: "paragraph", text: "Los términos y condiciones establecen el marco legal que regula la relación entre Cartagena Pet Delivery y nuestros usuarios. Al acceder a nuestros servicios, usted acepta cumplir con nuestras políticas internas, garantizando un servicio de calidad para el cuidado y gestión de las necesidades de su mascota. Estos términos pueden ser actualizados para asegurar el cumplimiento con las normativas locales y la mejora continua de nuestra logística." }
                 },
                 {
-                  heading: "Política de Privacidad",                  content: { type: "list", items: ["Recopilamos datos básicos de entrega.", "Protegemos su información con cifrado.", "No vendemos datos a terceros.", "Utilizamos cookies para mejorar la experiencia.", "Usted tiene derecho de acceso a sus datos.", "La retención de datos es limitada.", "Implementamos medidas de seguridad físicas.", "Notificamos sobre cambios en políticas."] }
+                  heading: "Política de Privacidad",                  content: { type: "list", items: ["Recopilamos información básica de contacto para optimizar la logística de entregas.", "Sus datos de pago son procesados a través de pasarelas seguras y no almacenamos información financiera sensible.", "Utilizamos cookies funcionales para mejorar la experiencia de navegación en nuestro portal virtual.", "Nunca compartimos datos personales con terceros para fines comerciales sin su aprobación expresa.", "Los registros de mascotas se utilizan exclusivamente para personalizar su experiencia y plan de nutrición.", "Derecho de acceso: Usted puede solicitar la eliminación o modificación de su información en cualquier momento.", "Implementamos protocolos de seguridad estándar en la industria para proteger su información contra accesos no autorizados.", "Su privacidad es nuestra prioridad para construir una relación de confianza duradera."] }
                 },
                 {
-                  heading: "Devoluciones y cambios",                  content: { type: "numbered-list", items: ["Notificar en un plazo de 24 horas tras la recepción.", "Producto debe estar en empaque original y sin uso."] }
+                  heading: "Devoluciones y cambios",                  content: { type: "numbered-list", items: ["Solicite cambios dentro de las primeras 24 horas posteriores a la recepción del pedido para garantizar la frescura del producto.", "El empaque original debe estar intacto y el producto sin signos de manipulación o uso indebido."] }
                 },
                 {
-                  heading: "Condiciones",                  content: { type: "list", items: ["Sin costo adicional por error de entrega.", "No aplica para productos perecederos abiertos.", "Requiere comprobante de compra.", "Inspección de empaque requerida.", "Reembolso procesado en 5 días hábiles."] }
+                  heading: "Condiciones",                  content: { type: "list", items: ["Las devoluciones por errores logísticos externos están cubiertas por nuestra garantía de satisfacción.", "Los productos perecederos abiertos no pueden ser objeto de cambio por políticas de higiene animal.", "Cualquier incidencia debe ser documentada con fotografía o video al momento de la entrega.", "El reembolso se gestiona bajo los términos de la pasarela utilizada en la transacción original.", "La disponibilidad de productos está sujeta a existencias en inventario al momento de procesar su solicitud."] }
                 }
               ]}
             />
