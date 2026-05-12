@@ -36,11 +36,9 @@ export default function TermsPage() {
             subtitle="Términos y condiciones"
             sections={[
               {
-                heading: "Introducción",                
-                content: [
+                heading: "Introducción",                content: [
                   {
-                    type: "paragraph",                    
-                    text: "Bienvenido a Cartagena Pet Delivery. Al acceder a nuestro sitio y utilizar nuestros servicios de suscripción y entrega, usted reconoce haber leído, comprendido y aceptado quedar vinculado por los siguientes términos y condiciones."
+                    type: "paragraph",                    text: "Bienvenido a Cartagena Pet Delivery. Al acceder a nuestro sitio y utilizar nuestros servicios de suscripción y entrega, usted reconoce haber leído, comprendido y aceptado quedar vinculado por los siguientes términos y condiciones."
                   },
                   {
                     type: "list",                    items: [
@@ -50,18 +48,13 @@ export default function TermsPage() {
                 ]
               },
               {
-                heading: "Uso del Servicio",                
-                content: [
+                heading: "Uso del Servicio",                content: [
                   {
-                    type: "paragraph",                    
-                    text: "Nuestro servicio está diseñado para facilitar la gestión del bienestar de su mascota. Nos comprometemos a entregar productos de alta calidad en los tiempos acordados."
+                    type: "paragraph",                    text: "Nuestro servicio está diseñado para facilitar la gestión del bienestar de su mascota. Nos comprometemos a entregar productos de alta calidad en los tiempos acordados."
                   },
                   {
-                    type: "list",                    
-                    items: [
-                      "Usted se compromete a proporcionar información precisa para la entrega.",                      
-                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      
-                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas."
+                    type: "list",                    items: [
+                      "Usted se compromete a proporcionar información precisa para la entrega.",                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas.",                      "El horario de atención es de lunes a sábado de 8am a 6pm.",                      "Las devoluciones de productos serán evaluadas caso a caso.",                      "La propiedad intelectual del sitio pertenece exclusivamente a la empresa.",                      "Los cupones de descuento no son acumulables con otras promociones.",                      "El usuario es responsable de mantener la seguridad de su cuenta."
                     ]
                   }
                 ]
