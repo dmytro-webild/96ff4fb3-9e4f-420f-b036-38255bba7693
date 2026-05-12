@@ -15,6 +15,7 @@ import { Poppins } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
 import { Public_Sans } from "next/font/google";
+import { Roboto } from "next/font/google";
 
 
 
@@ -37,14 +38,11 @@ export const metadata: Metadata = { title: 'Professional HVAC Services | Heating
 
 
 
-const libreBaskerville = Libre_Baskerville({
-  variable: "--font-libre-baskerville",
+
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
-  weight: ["400", "700"],
-});
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+  weight: ["100", "300", "400", "500", "700", "900"],
 });
 
 export default function RootLayout({
@@ -55,7 +53,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${libreBaskerville.variable} ${inter.variable} antialiased`}>
+        <body className={`${roboto.variable} antialiased`}>
           <Tag />
           {children}
           <script
