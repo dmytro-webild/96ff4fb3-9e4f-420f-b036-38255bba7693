@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
+import LegalSection from "@/components/legal/LegalSection";
 import ReactLenis from "lenis/react";
 
 export default function TermsPage() {
@@ -28,15 +29,27 @@ export default function TermsPage() {
                 button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
             />
         </div>
-        <div className="bg-[#E7DFD1] py-16">
-          <div className="max-w-4xl mx-auto px-4">
-            <h1 className="text-4xl font-bold mb-8 text-slate-900 opacity-100">Términos y condiciones</h1>
-            <div className="p-8 bg-white/50 rounded-2xl shadow-sm border border-white/20 opacity-100">
-              <p className="text-lg leading-relaxed text-slate-800">
-                Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes.
-              </p>
-            </div>
-          </div>
+        <div id="terms" data-section="terms" className="bg-[#E7DFD1] py-16">
+          <LegalSection 
+            layout="page"
+            title="Términos de servicio"
+            subtitle="Términos y condiciones"
+            sections={[
+              {
+                heading: "Introducción",                content: { 
+                  type: "paragraph", 
+                  text: "Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes."
+                }
+              },
+              {
+                heading: "Política de Envíos",                content: {
+                  type: "list",                  items: [
+                    "Entregas diarias de 8am a 6pm.",                    "Seguimiento continuo de pedidos.",                    "Prioridad en caso de escasez de productos."
+                  ]
+                }
+              }
+            ]}
+          />
         </div>
       </ReactLenis>
     </ThemeProvider>
