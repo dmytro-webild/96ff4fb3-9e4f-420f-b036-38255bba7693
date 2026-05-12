@@ -36,20 +36,32 @@ export default function TermsPage() {
             subtitle="Términos y condiciones"
             sections={[
               {
-                heading: "Introducción",                content: [
+                heading: "Introducción",                
+                content: [
                   {
-                    type: "paragraph",                    text: "Bienvenido a Cartagena Pet Delivery. Al acceder a nuestro sitio y utilizar nuestros servicios de suscripción y entrega, usted reconoce haber leído, comprendido y aceptado quedar vinculado por los siguientes términos y condiciones."
+                    type: "paragraph",                    
+                    text: "Bienvenido a Cartagena Pet Delivery. Al acceder a nuestro sitio y utilizar nuestros servicios de suscripción y entrega, usted reconoce haber leído, comprendido y aceptado quedar vinculado por los siguientes términos y condiciones."
+                  },
+                  {
+                    type: "list",                    items: [
+                      "Usted debe ser mayor de 18 años para contratar nuestros servicios.",                      "Proporcionar información de contacto verídica es obligatorio.",                      "Los pedidos se procesarán dentro de las 24 horas hábiles.",                      "Cualquier modificación requiere notificación previa de 48 horas.",                      "No nos hacemos responsables por errores en direcciones de entrega.",                      "Los precios están sujetos a cambios sin previo aviso.",                      "Las suscripciones pueden cancelarse en cualquier momento.",                      "El pago debe realizarse por los medios autorizados.",                      "Garantizamos la frescura de todos los alimentos entregados.",                      "Los tiempos de entrega pueden variar según condiciones logísticas.",                      "El uso de nuestra plataforma es exclusivamente personal.",                      "Respetamos la confidencialidad de sus datos personales.",                      "La disponibilidad de productos depende de nuestros proveedores.",                      "Cualquier disputa se resolverá de acuerdo a la ley local.",                      "Nos reservamos el derecho de admisión a usuarios frecuentes.",                      "Su satisfacción es nuestro compromiso principal."
+                    ]
                   }
                 ]
               },
               {
-                heading: "Uso del Servicio",                content: [
+                heading: "Uso del Servicio",                
+                content: [
                   {
-                    type: "paragraph",                    text: "Nuestro servicio está diseñado para facilitar la gestión del bienestar de su mascota. Nos comprometemos a entregar productos de alta calidad en los tiempos acordados."
+                    type: "paragraph",                    
+                    text: "Nuestro servicio está diseñado para facilitar la gestión del bienestar de su mascota. Nos comprometemos a entregar productos de alta calidad en los tiempos acordados."
                   },
                   {
-                    type: "list",                    items: [
-                      "Usted se compromete a proporcionar información precisa para la entrega.",                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas."
+                    type: "list",                    
+                    items: [
+                      "Usted se compromete a proporcionar información precisa para la entrega.",                      
+                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      
+                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas."
                     ]
                   }
                 ]
