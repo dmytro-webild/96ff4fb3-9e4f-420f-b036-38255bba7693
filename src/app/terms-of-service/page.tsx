@@ -39,21 +39,13 @@ export default function TermsPage() {
               subtitle="Términos de Servicio, Privacidad y Devoluciones"
               sections={[
                 {
-                  heading: "Términos y Condiciones",                  content: {
-                    type: "paragraph",                    text: "Al utilizar Cartagena Pet Delivery, usted acepta nuestras condiciones de servicio. Proporcionamos servicios de gestión y entrega para mascotas. Los pedidos se procesan según disponibilidad. Los precios y servicios pueden estar sujetos a cambios sin previo aviso."
-                  }
+                  heading: "Términos y Condiciones",                  content: { type: "paragraph", text: "Al utilizar Cartagena Pet Delivery, usted acepta nuestras condiciones de servicio. Proporcionamos servicios de gestión y entrega para mascotas. Los pedidos se procesan según disponibilidad. Los precios y servicios pueden estar sujetos a cambios sin previo aviso." }
                 },
                 {
-                  heading: "Política de Privacidad",                  content: {
-                    type: "paragraph",                    text: "Nos tomamos muy en serio la privacidad de sus datos. Recopilamos información necesaria para la logística de entrega y comunicación efectiva. No compartimos sus datos personales con terceros sin su consentimiento explícito."
-                  }
+                  heading: "Política de Privacidad",                  content: { type: "paragraph", text: "Nos tomamos muy en serio la privacidad de sus datos. Recopilamos información necesaria para la logística de entrega y comunicación efectiva. No compartimos sus datos personales con terceros sin su consentimiento explícito." }
                 },
                 {
-                  heading: "Devoluciones y Cambios",                  content: {
-                    type: "numbered-list",                    items: [
-                      "Los cambios de productos deben notificarse en un plazo de 24 horas tras la recepción.",                      "El producto debe estar en su empaque original y sin signos de uso.",                      "En caso de error en la entrega por nuestra parte, el cambio no tendrá costo adicional.",                      "No se aceptan devoluciones de productos perecederos o abiertos, salvo defecto de fábrica."
-                    ]
-                  }
+                  heading: "Devoluciones y Cambios",                  content: { type: "numbered-list", items: ["Los cambios de productos deben notificarse en un plazo de 24 horas tras la recepción.", "El producto debe estar en su empaque original y sin signos de uso.", "En caso de error en la entrega por nuestra parte, el cambio no tendrá costo adicional.", "No se aceptan devoluciones de productos perecederos o abiertos, salvo defecto de fábrica."] }
                 }
               ]}
             />
