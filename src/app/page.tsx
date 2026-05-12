@@ -33,10 +33,9 @@ export default function HvacPage() {
           <NavbarLayoutFloatingInline
             brandName="Cartagena Pet Delivery"
             navItems={[
-              { name: "Services", id: "services" },
+              { name: "Servicios", id: "services" },
               { name: "Parque virtual", id: "hero-carousel" },
-              { name: "Contact", id: "contact" },
-              { name: "Terms", id: "/terms-of-service" },
+              { name: "Contacto", id: "contact" },
             ]}
             button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
             animateOnLoad={false}
