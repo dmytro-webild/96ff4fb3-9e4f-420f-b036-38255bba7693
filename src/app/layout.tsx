@@ -24,10 +24,10 @@ export const metadata: Metadata = { title: 'Professional HVAC Services | Heating
 
 
 
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
+
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export default function RootLayout({
@@ -38,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${interTight.variable} antialiased`}>
+        <body className={`${montserrat.variable} antialiased`}>
           <Tag />
           {children}
           <script
