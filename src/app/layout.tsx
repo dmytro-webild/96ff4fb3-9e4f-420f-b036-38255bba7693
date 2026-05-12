@@ -12,6 +12,8 @@ import { Raleway } from "next/font/google";
 import { Libre_Baskerville } from "next/font/google";
 import { Inter_Tight } from "next/font/google";
 import { Poppins } from "next/font/google";
+import { Manrope } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 
 
 
@@ -28,8 +30,13 @@ export const metadata: Metadata = { title: 'Professional HVAC Services | Heating
 
 
 
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
+
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+});
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
 });
 
@@ -41,7 +48,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${montserrat.variable} antialiased`}>
+        <body className={`${manrope.variable} ${dmSans.variable} antialiased`}>
           <Tag />
           {children}
           <script
