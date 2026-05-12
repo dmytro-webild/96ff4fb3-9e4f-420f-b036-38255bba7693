@@ -1,7 +1,7 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarStyleCentered from "@/components/navbar/NavbarStyleCentered/NavbarStyleCentered";
+import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
 import LegalSection from "@/components/legal/LegalSection";
 import ReactLenis from "lenis/react";
 
@@ -13,33 +13,46 @@ export default function TermsPage() {
       borderRadius="soft"
       contentWidth="medium"
       sizing="medium"
-      background="circleGradient"
+      background="aurora"
       cardStyle="glass-elevated"
       primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="semibold"
     >
       <ReactLenis root>
-        <div id="nav" data-section="nav" className="bg-[#E7DFD1] py-8">
-            <NavbarStyleCentered
-                brandName="Cartagena Pet Delivery"
-                navItems={[
-                  { name: "Home", id: "/" },
-                ]}
-                button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
-            />
+        <div className="bg-[#E7DFD1] py-8">
+          <NavbarLayoutFloatingInline
+            brandName="Cartagena Pet Delivery"
+            navItems={[
+              { name: "Home", id: "/" },
+            ]}
+            button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
+          />
         </div>
-        <div id="terms" data-section="terms" className="bg-[#E7DFD1] py-16">
-          <LegalSection 
+        <div className="bg-[#E7DFD1] py-16">
+          <LegalSection
             layout="page"
             title="Términos de servicio"
             subtitle="Términos y condiciones"
             sections={[
               {
-                heading: "Introducción",                content: { type: "paragraph", text: "Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes." }
+                heading: "Introducción",                content: [
+                  {
+                    type: "paragraph",                    text: "Bienvenido a Cartagena Pet Delivery. Al acceder a nuestro sitio y utilizar nuestros servicios de suscripción y entrega, usted reconoce haber leído, comprendido y aceptado quedar vinculado por los siguientes términos y condiciones."
+                  }
+                ]
               },
               {
-                heading: "Política de Envíos",                content: { type: "list", items: ["Entregas diarias de 8am a 6pm.", "Seguimiento continuo de pedidos.", "Prioridad en caso de escasez de productos."] }
+                heading: "Uso del Servicio",                content: [
+                  {
+                    type: "paragraph",                    text: "Nuestro servicio está diseñado para facilitar la gestión del bienestar de su mascota. Nos comprometemos a entregar productos de alta calidad en los tiempos acordados."
+                  },
+                  {
+                    type: "list",                    items: [
+                      "Usted se compromete a proporcionar información precisa para la entrega.",                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas."
+                    ]
+                  }
+                ]
               }
             ]}
           />
