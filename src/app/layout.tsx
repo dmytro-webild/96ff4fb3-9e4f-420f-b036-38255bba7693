@@ -40,8 +40,13 @@ export const metadata: Metadata = { title: 'Professional HVAC Services | Heating
 
 
 
-const inter = Inter({
-  variable: "--font-inter",
+
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+});
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
 });
 
@@ -53,7 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${inter.variable} antialiased`}>
+        <body className={`${manrope.variable} ${dmSans.variable} antialiased`}>
           <Tag />
           {children}
           <script
