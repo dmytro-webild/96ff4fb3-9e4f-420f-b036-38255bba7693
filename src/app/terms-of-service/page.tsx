@@ -36,9 +36,8 @@ export default function TermsPage() {
             subtitle="Términos y condiciones"
             sections={[
               {
-                heading: "Introducción",                content: { 
-                  type: "paragraph", 
-                  text: "Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes."
+                heading: "Introducción",                content: {
+                  type: "paragraph",                  text: "Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes."
                 }
               },
               {
