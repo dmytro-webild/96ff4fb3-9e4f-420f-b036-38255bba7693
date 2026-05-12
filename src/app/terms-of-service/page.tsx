@@ -30,8 +30,8 @@ export default function TermsPage() {
         </div>
         <div className="bg-[#E7DFD1] py-16">
           <div className="max-w-4xl mx-auto px-4">
-            <h1 className="text-4xl font-bold mb-8">Términos y condiciones</h1>
-            <div className="p-8 bg-white/50 rounded-2xl shadow-sm border border-white/20">
+            <h1 className="text-4xl font-bold mb-8 text-slate-900 opacity-100">Términos y condiciones</h1>
+            <div className="p-8 bg-white/50 rounded-2xl shadow-sm border border-white/20 opacity-100">
               <p className="text-lg leading-relaxed text-slate-800">
                 Al utilizar nuestro servicio de suscripción y entrega a domicilio, aceptas cumplir con nuestras políticas de gestión de pedidos y tiempos de respuesta. Nos comprometemos a garantizar la calidad de los productos entregados y la puntualidad en nuestros recorridos. Cualquier modificación en los servicios debe notificarse con antelación para asegurar la continuidad operativa sin inconvenientes.
               </p>
