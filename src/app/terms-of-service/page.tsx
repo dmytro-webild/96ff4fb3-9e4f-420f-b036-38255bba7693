@@ -29,30 +29,15 @@ export default function TermsPage() {
                 button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
             />
         </div>
-        <LegalSection
-          layout="page"
-          title="Términos de Servicio"
-          sections={[
-            {
-              heading: "Términos y Condiciones",              content: [
-                { type: "paragraph", text: "Bienvenido a Cartagena Pet Delivery. Al utilizar nuestros servicios, usted acepta los siguientes términos que rigen nuestra relación comercial." },
-                { type: "list", items: ["El servicio está disponible exclusivamente en la ciudad de Cartagena.", "Los pedidos deben realizarse con al menos 24 horas de antelación para asegurar disponibilidad.", "Nos reservamos el derecho de ajustar los precios según las condiciones del mercado y proveedores."] }
-              ]
-            },
-            {
-              heading: "Política de Privacidad",              content: [
-                { type: "paragraph", text: "Su información personal es tratada con la máxima confidencialidad. Recopilamos datos básicos de contacto y preferencias de sus mascotas solo para mejorar la eficiencia del servicio." },
-                { type: "list", items: ["No compartimos datos con terceros sin su consentimiento explícito.", "Los pagos son gestionados mediante pasarelas seguras.", "Usted tiene derecho a solicitar la eliminación de sus datos en cualquier momento."] }
-              ]
-            },
-            {
-              heading: "Devoluciones y Cambios",              content: [
-                { type: "paragraph", text: "Garantizamos la satisfacción con los productos entregados. Si recibe un producto en mal estado, procederemos con el cambio de manera inmediata." },
-                { type: "numbered-list", items: ["Notifique cualquier irregularidad en el producto dentro de las primeras 12 horas tras la recepción.", "El producto debe conservar su empaque original.", "Los cambios están sujetos a disponibilidad de inventario."] }
-              ]
-            }
-          ]}
-        />
+        <div className="bg-[#E7DFD1] py-16">
+          <div className="max-w-4xl mx-auto px-4">
+            <h1 className="text-3xl font-bold mb-8">Términos de Servicio</h1>
+            <textarea 
+                className="w-full h-[600px] p-6 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none resize-none"
+                placeholder="Copia y pega toda tu información legal aquí..."
+            />
+          </div>
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );
