@@ -1,7 +1,7 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
+import NavbarStyleCentered from "@/components/navbar/NavbarStyleCentered/NavbarStyleCentered";
 import LegalSection from "@/components/legal/LegalSection";
 import ReactLenis from "lenis/react";
 
@@ -21,14 +21,14 @@ export default function TermsPage() {
     >
       <ReactLenis root>
         <div className="bg-[#E7DFD1] py-8">
-          <NavbarLayoutFloatingInline
+          <NavbarStyleCentered
             brandName="Cartagena Pet Delivery"
             navItems={[
               { name: "Home", id: "/" },
               { name: "Services", id: "/#services" },
               { name: "Contacto", id: "/#contact" },
             ]}
-            button={{ text: "WhatsApp ", href: "https://wa.me/573011471991" }}
+            button={{ text: "WhatsApp", href: "https://wa.me/573011471991" }}
           />
         </div>
         <div className="bg-[#E7DFD1] py-16">
