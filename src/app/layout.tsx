@@ -19,7 +19,7 @@ import { Roboto } from "next/font/google";
 
 
 
-export const metadata: Metadata = { title: 'Términos Legales | Cartagena Pet Delivery', description: 'Consulte nuestros términos de servicio, política de privacidad y condiciones de devolución.' };
+export const metadata: Metadata = { title: 'Professional HVAC Services | Heating, Cooling & Air Quality', description: 'Expert HVAC installation, repair, and maintenance services. Keep your home comfortable year-round with our reliable heating and cooling solutions.' };
 
 
 
