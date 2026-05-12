@@ -56,6 +56,14 @@ export default function TermsPage() {
                     type: "list",                    items: [
                       "Usted se compromete a proporcionar información precisa para la entrega.",                      "Cualquier cambio en los pedidos debe realizarse con antelación.",                      "Nos reservamos el derecho de modificar los términos de servicio según las necesidades operativas.",                      "El horario de atención es de lunes a sábado de 8am a 6pm.",                      "Las devoluciones de productos serán evaluadas caso a caso.",                      "La propiedad intelectual del sitio pertenece exclusivamente a la empresa.",                      "Los cupones de descuento no son acumulables con otras promociones.",                      "El usuario es responsable de mantener la seguridad de su cuenta."
                     ]
+                  },
+                  {
+                    type: "paragraph",                    text: "Procesos de seguridad y recuperación:"
+                  },
+                  {
+                    type: "list",                    items: [
+                      "Active la autenticación en dos pasos en el panel de usuario.",                      "Nunca comparta sus credenciales con terceros.",                      "Utilice una contraseña única y compleja.",                      "Actualice sus datos de contacto regularmente.",                      "Cierre sesión al utilizar dispositivos públicos.",                      "Monitoree sus notificaciones de inicio de sesión.",                      "Reporte actividades sospechosas de inmediato."
+                    ]
                   }
                 ]
               }
